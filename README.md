@@ -41,10 +41,10 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.01.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.01.1), today) - clone of puppetlabs/puppet-runtime
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 4 days ago) - Bolt integration plugin for Foreman
-- [puppetlabs/puppetlabs-apache](https://github.com/puppetlabs/puppetlabs-apache) ([v13.6.0](https://github.com/puppetlabs/puppetlabs-apache/releases/tag/v13.6.0), 5 days ago) - Puppet module for the Apache httpd server, maintained by Puppet, Inc. 
-- [puppetlabs/puppetlabs-postgresql](https://github.com/puppetlabs/puppetlabs-postgresql) ([v10.9.0](https://github.com/puppetlabs/puppetlabs-postgresql/releases/tag/v10.9.0), 6 days ago) - Puppet module for managing PostgreSQL
+- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.01.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.01.1), 1 day ago) - clone of puppetlabs/puppet-runtime
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 5 days ago) - Bolt integration plugin for Foreman
+- [puppetlabs/puppetlabs-apache](https://github.com/puppetlabs/puppetlabs-apache) ([v13.6.0](https://github.com/puppetlabs/puppetlabs-apache/releases/tag/v13.6.0), 6 days ago) - Puppet module for the Apache httpd server, maintained by Puppet, Inc. 
+- [puppetlabs/puppetlabs-postgresql](https://github.com/puppetlabs/puppetlabs-postgresql) ([v10.9.0](https://github.com/puppetlabs/puppetlabs-postgresql/releases/tag/v10.9.0), 1 week ago) - Puppet module for managing PostgreSQL
 - [choria-io/go-choria](https://github.com/choria-io/go-choria) ([v0.30.4](https://github.com/choria-io/go-choria/releases/tag/v0.30.4), 1 week ago) - Backplane Development Framework and Server hosting Choria Agents, Networks, Federations and Streaming Data
 - [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.41.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.41.0), 1 week ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
 - [OpenVoxProject/openvoxdb](https://github.com/OpenVoxProject/openvoxdb) ([8.18.1](https://github.com/OpenVoxProject/openvoxdb/releases/tag/8.18.1), 1 week ago) - clone of puppetlabs/puppetdb
@@ -69,11 +69,11 @@ Statement from Puppet Inc.:
 #### The last 10 repositories I contributed to
 
 
-- [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (today)
-- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (1 day ago)
-- [bastelfreak/ittage2026](https://github.com/bastelfreak/ittage2026) -  (1 day ago)
-- [choria-io/puppet-choria](https://github.com/choria-io/puppet-choria) - Module to install and manage Choria (4 days ago)
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (4 days ago)
+- [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (1 day ago)
+- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (2 days ago)
+- [bastelfreak/ittage2026](https://github.com/bastelfreak/ittage2026) -  (2 days ago)
+- [choria-io/puppet-choria](https://github.com/choria-io/puppet-choria) - Module to install and manage Choria (5 days ago)
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (5 days ago)
 - [OpenVoxProject/openvox-sbom-tools](https://github.com/OpenVoxProject/openvox-sbom-tools) - Tooling for generating and manipulating Software Bill of Materials (SBOMs) for OpenVox projects. (1 week ago)
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) - clone of puppetlabs/puppet-runtime (1 week ago)
 - [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) - Community implementation of Facter (2 weeks ago)
