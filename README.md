@@ -41,6 +41,7 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
+- [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), today) - clone of puppetlabs/puppetserver-helm-chart
 - [OpenVoxProject/openvox-server](https://github.com/OpenVoxProject/openvox-server) ([8.19.0](https://github.com/OpenVoxProject/openvox-server/releases/tag/8.19.0), today) - clone of puppetlabs/puppetserver
 - [puppetlabs/puppetlabs-java_ks](https://github.com/puppetlabs/puppetlabs-java_ks) ([v6.2.0](https://github.com/puppetlabs/puppetlabs-java_ks/releases/tag/v6.2.0), today) -  Uses a combination of keytool and openssl to manage entries in a Java keystore
 - [OpenVoxProject/trapperkeeper-authorization](https://github.com/OpenVoxProject/trapperkeeper-authorization) ([2.5.1](https://github.com/OpenVoxProject/trapperkeeper-authorization/releases/tag/2.5.1), today) - clone of puppetlabs/trapperkeeper-authorization
@@ -50,7 +51,6 @@ Statement from Puppet Inc.:
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 1 week ago) - Bolt integration plugin for Foreman
 - [puppetlabs/puppetlabs-apache](https://github.com/puppetlabs/puppetlabs-apache) ([v13.6.0](https://github.com/puppetlabs/puppetlabs-apache/releases/tag/v13.6.0), 1 week ago) - Puppet module for the Apache httpd server, maintained by Puppet, Inc. 
 - [puppetlabs/puppetlabs-postgresql](https://github.com/puppetlabs/puppetlabs-postgresql) ([v10.9.0](https://github.com/puppetlabs/puppetlabs-postgresql/releases/tag/v10.9.0), 1 week ago) - Puppet module for managing PostgreSQL
-- [choria-io/go-choria](https://github.com/choria-io/go-choria) ([v0.30.4](https://github.com/choria-io/go-choria/releases/tag/v0.30.4), 2 weeks ago) - Backplane Development Framework and Server hosting Choria Agents, Networks, Federations and Streaming Data
 
 #### 📜 My recent blog posts
 
