@@ -69,9 +69,9 @@ Statement from Puppet Inc.:
 #### The last 10 repositories I contributed to
 
 
-- [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) - clone of puppetlabs/puppetserver-helm-chart (today)
 - [OpenVoxProject/openvox-sbom-tools](https://github.com/OpenVoxProject/openvox-sbom-tools) - Tooling for generating and manipulating Software Bill of Materials (SBOMs) for OpenVox projects. (today)
-- [bastelfreak/ittage2026](https://github.com/bastelfreak/ittage2026) -  (1 day ago)
+- [bastelfreak/ittage2026](https://github.com/bastelfreak/ittage2026) -  (today)
+- [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) - clone of puppetlabs/puppetserver-helm-chart (today)
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (4 days ago)
 - [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (6 days ago)
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) - clone of puppetlabs/puppet-runtime (6 days ago)
