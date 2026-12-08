@@ -41,6 +41,7 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
+- [OpenVoxProject/openvoxdb](https://github.com/OpenVoxProject/openvoxdb) ([9.3.0](https://github.com/OpenVoxProject/openvoxdb/releases/tag/9.3.0), today) - clone of puppetlabs/puppetdb
 - [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), today) - clone of puppetlabs/puppetserver-helm-chart
 - [OpenVoxProject/openvox-server](https://github.com/OpenVoxProject/openvox-server) ([8.19.0](https://github.com/OpenVoxProject/openvox-server/releases/tag/8.19.0), today) - clone of puppetlabs/puppetserver
 - [puppetlabs/puppetlabs-java_ks](https://github.com/puppetlabs/puppetlabs-java_ks) ([v6.2.0](https://github.com/puppetlabs/puppetlabs-java_ks/releases/tag/v6.2.0), today) -  Uses a combination of keytool and openssl to manage entries in a Java keystore
@@ -50,7 +51,6 @@ Statement from Puppet Inc.:
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.01.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.01.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 1 week ago) - Bolt integration plugin for Foreman
 - [puppetlabs/puppetlabs-apache](https://github.com/puppetlabs/puppetlabs-apache) ([v13.6.0](https://github.com/puppetlabs/puppetlabs-apache/releases/tag/v13.6.0), 1 week ago) - Puppet module for the Apache httpd server, maintained by Puppet, Inc. 
-- [puppetlabs/puppetlabs-postgresql](https://github.com/puppetlabs/puppetlabs-postgresql) ([v10.9.0](https://github.com/puppetlabs/puppetlabs-postgresql/releases/tag/v10.9.0), 1 week ago) - Puppet module for managing PostgreSQL
 
 #### 📜 My recent blog posts
 
