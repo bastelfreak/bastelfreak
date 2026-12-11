@@ -41,6 +41,7 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
+- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.11.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.11.1), today) - clone of puppetlabs/puppet-runtime
 - [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.42.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.42.0), 1 day ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
 - [OpenVoxProject/openvoxdb](https://github.com/OpenVoxProject/openvoxdb) ([9.3.0](https://github.com/OpenVoxProject/openvoxdb/releases/tag/9.3.0), 3 days ago) - clone of puppetlabs/puppetdb
 - [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), 3 days ago) - clone of puppetlabs/puppetserver-helm-chart
@@ -49,7 +50,6 @@ Statement from Puppet Inc.:
 - [OpenVoxProject/trapperkeeper-authorization](https://github.com/OpenVoxProject/trapperkeeper-authorization) ([2.5.1](https://github.com/OpenVoxProject/trapperkeeper-authorization/releases/tag/2.5.1), 3 days ago) - clone of puppetlabs/trapperkeeper-authorization
 - [OpenVoxProject/jruby-utils](https://github.com/OpenVoxProject/jruby-utils) ([7.1.0](https://github.com/OpenVoxProject/jruby-utils/releases/tag/7.1.0), 1 week ago) - Tools for working with JRuby from Clojure
 - [OpenVoxProject/jruby-deps](https://github.com/OpenVoxProject/jruby-deps) ([9.4.16.1-1](https://github.com/OpenVoxProject/jruby-deps/releases/tag/9.4.16.1-1), 1 week ago) - clone of puppetlabs/jruby-deps
-- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.01.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.01.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 2 weeks ago) - Bolt integration plugin for Foreman
 
 #### 📜 My recent blog posts
