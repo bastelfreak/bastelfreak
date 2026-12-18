@@ -41,16 +41,16 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 days ago) - Bolt integration plugin for Foreman
-- [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 3 days ago) - Puppet module to manage ssh server and client
-- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.11.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.11.1), 6 days ago) - clone of puppetlabs/puppet-runtime
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 3 days ago) - Bolt integration plugin for Foreman
+- [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 4 days ago) - Puppet module to manage ssh server and client
+- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.11.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.11.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.42.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.42.0), 1 week ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
 - [OpenVoxProject/openvoxdb](https://github.com/OpenVoxProject/openvoxdb) ([9.3.0](https://github.com/OpenVoxProject/openvoxdb/releases/tag/9.3.0), 1 week ago) - clone of puppetlabs/puppetdb
 - [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), 1 week ago) - clone of puppetlabs/puppetserver-helm-chart
 - [OpenVoxProject/openvox-server](https://github.com/OpenVoxProject/openvox-server) ([8.19.0](https://github.com/OpenVoxProject/openvox-server/releases/tag/8.19.0), 1 week ago) - clone of puppetlabs/puppetserver
 - [puppetlabs/puppetlabs-java_ks](https://github.com/puppetlabs/puppetlabs-java_ks) ([v6.2.0](https://github.com/puppetlabs/puppetlabs-java_ks/releases/tag/v6.2.0), 1 week ago) -  Uses a combination of keytool and openssl to manage entries in a Java keystore
 - [OpenVoxProject/trapperkeeper-authorization](https://github.com/OpenVoxProject/trapperkeeper-authorization) ([2.5.1](https://github.com/OpenVoxProject/trapperkeeper-authorization/releases/tag/2.5.1), 1 week ago) - clone of puppetlabs/trapperkeeper-authorization
-- [OpenVoxProject/jruby-utils](https://github.com/OpenVoxProject/jruby-utils) ([7.1.0](https://github.com/OpenVoxProject/jruby-utils/releases/tag/7.1.0), 1 week ago) - Tools for working with JRuby from Clojure
+- [OpenVoxProject/jruby-utils](https://github.com/OpenVoxProject/jruby-utils) ([7.1.0](https://github.com/OpenVoxProject/jruby-utils/releases/tag/7.1.0), 2 weeks ago) - Tools for working with JRuby from Clojure
 
 #### 📜 My recent blog posts
 
@@ -69,12 +69,12 @@ Statement from Puppet Inc.:
 #### The last 10 repositories I contributed to
 
 
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (today)
-- [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (2 days ago)
-- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) - Choria agent for implementing file transfers (2 days ago)
-- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (4 days ago)
-- [OpenVoxProject/openvoxproject.github.io](https://github.com/OpenVoxProject/openvoxproject.github.io) - Source for openvoxproject.org, the OpenVox project website (6 days ago)
-- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) - Community implementation of Facter (6 days ago)
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (1 day ago)
+- [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (3 days ago)
+- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) - Choria agent for implementing file transfers (3 days ago)
+- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (5 days ago)
+- [OpenVoxProject/openvoxproject.github.io](https://github.com/OpenVoxProject/openvoxproject.github.io) - Source for openvoxproject.org, the OpenVox project website (1 week ago)
+- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) - Community implementation of Facter (1 week ago)
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) - clone of puppetlabs/puppet-runtime (1 week ago)
 - [OpenVoxProject/container-openvoxserver](https://github.com/OpenVoxProject/container-openvoxserver) - Container builds for the OpenVox server (1 week ago)
 - [OpenVoxProject/openvox-sbom-tools](https://github.com/OpenVoxProject/openvox-sbom-tools) - Tooling for generating and manipulating Software Bill of Materials (SBOMs) for OpenVox projects. (1 week ago)
