@@ -41,11 +41,11 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.0](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.0), 1 day ago) - Choria agent for implementing file transfers
-- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 2 days ago) - clone of puppetlabs/puppet-runtime
+- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.0](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.0), 2 days ago) - Choria agent for implementing file transfers
+- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 3 days ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 1 week ago) - Bolt integration plugin for Foreman
 - [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 1 week ago) - Puppet module to manage ssh server and client
-- [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.42.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.42.0), 1 week ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
+- [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.42.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.42.0), 2 weeks ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
 - [OpenVoxProject/openvoxdb](https://github.com/OpenVoxProject/openvoxdb) ([9.3.0](https://github.com/OpenVoxProject/openvoxdb/releases/tag/9.3.0), 2 weeks ago) - clone of puppetlabs/puppetdb
 - [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), 2 weeks ago) - clone of puppetlabs/puppetserver-helm-chart
 - [OpenVoxProject/openvox-server](https://github.com/OpenVoxProject/openvox-server) ([8.19.0](https://github.com/OpenVoxProject/openvox-server/releases/tag/8.19.0), 2 weeks ago) - clone of puppetlabs/puppetserver
@@ -56,7 +56,7 @@ Statement from Puppet Inc.:
 
 
 - [Debug systemd and define a loglevel](https://blog.bastelfreak.de/2022/02/debug-systemd-and-define-a-loglevel/) (4 years ago)
-- [systemd unit hardening followup followup](https://blog.bastelfreak.de/2022/01/systemd-unit-hardening-followup-followup/) (4 years ago)
+- [systemd unit hardening followup followup](https://blog.bastelfreak.de/2022/01/systemd-unit-hardening-followup-followup/) (5 years ago)
 - [Puppet PQL Queries](https://blog.bastelfreak.de/2022/01/puppet-pql-queries/) (5 years ago)
 - [PostgreSQL: Do a VACUUM FULL without exclusive locks!](https://blog.bastelfreak.de/2022/01/postgresql-do-a-vacuum-full-without-exclusive-locks/) (5 years ago)
 - [systemd unit hardening followup](https://blog.bastelfreak.de/2022/01/systemd-unit-hardening-followup/) (5 years ago)
@@ -69,9 +69,9 @@ Statement from Puppet Inc.:
 #### The last 10 repositories I contributed to
 
 
-- [choria-io/choria-mcorpc-support](https://github.com/choria-io/choria-mcorpc-support) - Support libraries to enable Ruby agents and clients to communicate with the Choria Server (today)
-- [bastelfreak/cfgmgmtcamp2027](https://github.com/bastelfreak/cfgmgmtcamp2027) -  (2 days ago)
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (6 days ago)
+- [choria-io/choria-mcorpc-support](https://github.com/choria-io/choria-mcorpc-support) - Support libraries to enable Ruby agents and clients to communicate with the Choria Server (1 day ago)
+- [bastelfreak/cfgmgmtcamp2027](https://github.com/bastelfreak/cfgmgmtcamp2027) -  (3 days ago)
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (1 week ago)
 - [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (1 week ago)
 - [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) - Choria agent for implementing file transfers (1 week ago)
 - [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (1 week ago)
