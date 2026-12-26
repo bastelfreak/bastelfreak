@@ -41,8 +41,8 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.0](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.0), 3 days ago) - Choria agent for implementing file transfers
-- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 4 days ago) - clone of puppetlabs/puppet-runtime
+- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.0](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.0), 4 days ago) - Choria agent for implementing file transfers
+- [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 5 days ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 1 week ago) - Bolt integration plugin for Foreman
 - [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 1 week ago) - Puppet module to manage ssh server and client
 - [puppetlabs/puppetlabs-peadm](https://github.com/puppetlabs/puppetlabs-peadm) ([v3.42.0](https://github.com/puppetlabs/puppetlabs-peadm/releases/tag/v3.42.0), 2 weeks ago) - A Puppet module defining Bolt plans used to automate Puppet Enterprise deployments
@@ -69,8 +69,8 @@ Statement from Puppet Inc.:
 #### The last 10 repositories I contributed to
 
 
-- [choria-io/choria-mcorpc-support](https://github.com/choria-io/choria-mcorpc-support) - Support libraries to enable Ruby agents and clients to communicate with the Choria Server (2 days ago)
-- [bastelfreak/cfgmgmtcamp2027](https://github.com/bastelfreak/cfgmgmtcamp2027) -  (4 days ago)
+- [choria-io/choria-mcorpc-support](https://github.com/choria-io/choria-mcorpc-support) - Support libraries to enable Ruby agents and clients to communicate with the Choria Server (3 days ago)
+- [bastelfreak/cfgmgmtcamp2027](https://github.com/bastelfreak/cfgmgmtcamp2027) -  (5 days ago)
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (1 week ago)
 - [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (1 week ago)
 - [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) - Choria agent for implementing file transfers (1 week ago)
