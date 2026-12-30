@@ -41,6 +41,7 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
+- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) ([6.3.0](https://github.com/OpenVoxProject/openfact/releases/tag/6.3.0), today) - Community implementation of Facter
 - [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.1](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.1), 3 days ago) - Choria agent for implementing file transfers
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 weeks ago) - Bolt integration plugin for Foreman
@@ -50,7 +51,6 @@ Statement from Puppet Inc.:
 - [OpenVoxProject/openvox-helm-chart](https://github.com/OpenVoxProject/openvox-helm-chart) ([v12.0.0](https://github.com/OpenVoxProject/openvox-helm-chart/releases/tag/v12.0.0), 3 weeks ago) - clone of puppetlabs/puppetserver-helm-chart
 - [OpenVoxProject/openvox-server](https://github.com/OpenVoxProject/openvox-server) ([8.19.0](https://github.com/OpenVoxProject/openvox-server/releases/tag/8.19.0), 3 weeks ago) - clone of puppetlabs/puppetserver
 - [puppetlabs/puppetlabs-java_ks](https://github.com/puppetlabs/puppetlabs-java_ks) ([v6.2.0](https://github.com/puppetlabs/puppetlabs-java_ks/releases/tag/v6.2.0), 3 weeks ago) -  Uses a combination of keytool and openssl to manage entries in a Java keystore
-- [OpenVoxProject/trapperkeeper-authorization](https://github.com/OpenVoxProject/trapperkeeper-authorization) ([2.5.1](https://github.com/OpenVoxProject/trapperkeeper-authorization/releases/tag/2.5.1), 3 weeks ago) - clone of puppetlabs/trapperkeeper-authorization
 
 #### 📜 My recent blog posts
 
