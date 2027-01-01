@@ -41,9 +41,9 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) ([8.35.0](https://github.com/OpenVoxProject/openvox/releases/tag/8.35.0), today) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform.
-- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) ([6.3.0](https://github.com/OpenVoxProject/openfact/releases/tag/6.3.0), 1 day ago) - Community implementation of Facter
-- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.1](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.1), 4 days ago) - Choria agent for implementing file transfers
+- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) ([9.6.0](https://github.com/OpenVoxProject/openvox/releases/tag/9.6.0), 1 day ago) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform.
+- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) ([6.3.0](https://github.com/OpenVoxProject/openfact/releases/tag/6.3.0), 2 days ago) - Community implementation of Facter
+- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.1](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.1), 5 days ago) - Choria agent for implementing file transfers
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 weeks ago) - Bolt integration plugin for Foreman
 - [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 2 weeks ago) - Puppet module to manage ssh server and client
@@ -75,8 +75,8 @@ Statement from Puppet Inc.:
 - [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) - Choria agent for implementing file transfers (2 weeks ago)
 - [OpenVoxProject/openbolt](https://github.com/OpenVoxProject/openbolt) - clone of puppetlabs/bolt (2 weeks ago)
 - [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform. (2 weeks ago)
-- [OpenVoxProject/openvoxproject.github.io](https://github.com/OpenVoxProject/openvoxproject.github.io) - Source for openvoxproject.org, the OpenVox project website (2 weeks ago)
-- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) - Community implementation of Facter (2 weeks ago)
+- [OpenVoxProject/openvoxproject.github.io](https://github.com/OpenVoxProject/openvoxproject.github.io) - Source for openvoxproject.org, the OpenVox project website (3 weeks ago)
+- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) - Community implementation of Facter (3 weeks ago)
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) - clone of puppetlabs/puppet-runtime (3 weeks ago)
 - [OpenVoxProject/container-openvoxserver](https://github.com/OpenVoxProject/container-openvoxserver) - Container builds for the OpenVox server (3 weeks ago)
 
