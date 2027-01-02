@@ -41,9 +41,9 @@ Statement from Puppet Inc.:
 #### 🔭 Latest releases I've contributed to
 
 
-- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) ([9.6.0](https://github.com/OpenVoxProject/openvox/releases/tag/9.6.0), 1 day ago) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform.
-- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) ([6.3.0](https://github.com/OpenVoxProject/openfact/releases/tag/6.3.0), 2 days ago) - Community implementation of Facter
-- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.1](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.1), 5 days ago) - Choria agent for implementing file transfers
+- [OpenVoxProject/openvox](https://github.com/OpenVoxProject/openvox) ([9.6.0](https://github.com/OpenVoxProject/openvox/releases/tag/9.6.0), 2 days ago) - OpenVox is the modern open source implementation of the world&#39;s most capable configuration management platform.
+- [OpenVoxProject/openfact](https://github.com/OpenVoxProject/openfact) ([6.3.0](https://github.com/OpenVoxProject/openfact/releases/tag/6.3.0), 3 days ago) - Community implementation of Facter
+- [overlookinfra/file_transfer-agent](https://github.com/overlookinfra/file_transfer-agent) ([1.1.1](https://github.com/overlookinfra/file_transfer-agent/releases/tag/1.1.1), 6 days ago) - Choria agent for implementing file transfers
 - [OpenVoxProject/puppet-runtime](https://github.com/OpenVoxProject/puppet-runtime) ([2026.12.21.1](https://github.com/OpenVoxProject/puppet-runtime/releases/tag/2026.12.21.1), 1 week ago) - clone of puppetlabs/puppet-runtime
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 weeks ago) - Bolt integration plugin for Foreman
 - [saz/puppet-ssh](https://github.com/saz/puppet-ssh) ([v15.3.0](https://github.com/saz/puppet-ssh/releases/tag/v15.3.0), 2 weeks ago) - Puppet module to manage ssh server and client
